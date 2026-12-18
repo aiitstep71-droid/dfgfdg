@@ -1,0 +1,21 @@
+{
+  "name": "deskvibe-mvp-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Минималистичный веб-магазин аксессуаров для рабочего места (Vibe Coding Sprint MVP)",
+  "scripts": {
+    "dev": "npx serve . -l 3000",
+    "start": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "html",
+    "css",
+    "javascript",
+    "es-modules",
+    "ecommerce",
+    "mvp",
+    "vercel"
+  ],
+  "license": "MIT"
+}
